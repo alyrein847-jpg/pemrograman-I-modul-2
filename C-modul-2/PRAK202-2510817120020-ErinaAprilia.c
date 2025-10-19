@@ -8,6 +8,6 @@ int main(){
     scanf ("%f", &kedua);
 
     hasil = pertama + kedua;
-    printf("Hasil dari penjumlahan nilai pertama %f dan nilai kedua %f adalah %.2f", pertama, kedua, hasil);
+    printf("Hasil dari penjumlahan nilai pertama %.2f dan nilai kedua %.2f adalah %.2f", pertama, kedua, hasil);
     return 0;
 }

@@ -5,7 +5,7 @@ int main (){
     char NIM[15];
     char paralel[10];
     char ttl[45];
-    char alamat[40];
+    char alamat[50];
     char hobi[30];
     char nohp[13];
 
@@ -18,7 +18,7 @@ int main (){
     printf("Masukkan Tempat/Tanggal Lahir: ");
     fgets(ttl, 45, stdin);
     printf("Masukkan alamat: ");
-    fgets(alamat, 40, stdin);
+    fgets(alamat, 50, stdin);
     printf("Masukkan Hobby: ");
     fgets(hobi, 30, stdin);
     printf("Masukkan No.HP: ");
